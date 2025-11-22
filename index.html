@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title> Balanceo Nginx</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Balanceo Nginx</h1>
+  </header>
+
+  <main>
+    <section class="controls">
+      <label for="mode">Modo de conexión:</label>
+      <select id="mode">
+        <option value="proxy" selected>Via Proxy (recomendado)</option>
+        <option value="direct">Directo (CORS en backends requerido)</option>
+      </select>
+      <button id="testBtn">Probar backends</button>
+    </section>
+
+    <section class="results">
+      <h2>Resultados</h2>
+      <div id="resultsArea">"Probar backends".</div>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
